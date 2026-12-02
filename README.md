@@ -1,3 +1,39 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/dawn-of-war-4/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
+
+# Warhammer 40,000: Dawn of War IV - Mod Menu & Cheat Engine Table (.CT)
+
+Native Tactical Cogitator mod (free 4-tab Lite + Full Sandbox & Battle Director with 18 squads) and 5-script Cheat Engine .CT table for solo play.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Tactical Cogitator Full (Early Access): 3.0x camera zoom, no fog of war (Alt+8), zero cooldowns (Alt+6), instant tech, god mode, 4x build speed, and 18-squad spawner across 4 factions
+- Free Lite (winhttp.dll, 0 .exe, Steam Deck): 3.0x camera, free tilt, map bounds off, hide HUD (Alt+3), photo mode, 0.25x-3x speed, unit painter, save backup, +2,500 resources, and +100 pop cap
+- Cheat Engine .CT table (Windows): 5 AOB scripts for +2,500 Requisition, +2,500 Power, +100 army cap, 2.0x camera zoom, and 2x battle speed
+
+## Install
+
+1. Native module (Windows): extract winhttp.dll from DawnOfWar4-Cogitator-Lite-RU-v1.0.zip (free Lite) or DawnOfWar4-Cogitator-Full-RU-v1.0.zip (Full) into the game root folder next to DawnOfWar4.exe.
+2. On Steam Deck / Linux, add WINEDLLOVERRIDES="winhttp=n,b" %COMMAND% to Steam launch options.
+3. In single-player campaign or skirmish, press F1 (or L3 + R3 on gamepad); the module auto-disables in multiplayer.
+4. Cheat Engine .CT table (Windows): open DawnOfWar4_RU_v1.0.CT in Cheat Engine 7.5+, attach to DawnOfWar4.exe while unpaused, and enable scripts one by one (no Ctrl+A).
+
+VirusTotal: [DawnOfWar4-Cogitator-Full-RU-v1.0.zip - 1/66](https://www.virustotal.com/gui/file/49b8e59a20ea1438a5675514f376d6d43764991f9037a4eb1e7c85d5c04e10f0) · [DawnOfWar4-Cogitator-Lite-RU-v1.0.zip - 0/66](https://www.virustotal.com/gui/file/29b9ce2f1d7cec893845cd3a2bc2922b1f5983ac9c9810cb6fc1dc3fd3fc8fe0) · [DawnOfWar4-CheatTable-RU-v1.0.zip - 0/63](https://www.virustotal.com/gui/file/f1759f12d1400a7e4c365334079a502362737475aa590e948a710e3a053d6040) · [DawnOfWar4_RU_v1.0.CT - 0/61](https://www.virustotal.com/gui/file/144f64fd38c2a75f44943e6b0d39f430f28cae2a0b1ba544cffa427097039d71)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/dawn-of-war-4/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 [Видео-демо и файлы на сайте](https://neoru-droid.github.io/games/dawn-of-war-4/) · [Telegram @neoru_droid](https://t.me/neoru_droid) · [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
 
 # Warhammer 40,000: Dawn of War IV - «Тактический когитатор» и таблица Cheat Engine
