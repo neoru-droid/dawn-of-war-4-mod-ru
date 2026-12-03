@@ -1,34 +1,43 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#ru)
 
-# Warhammer 40,000: Dawn of War IV - Tactical Cogitator v1.4 & Cheat Engine Table (.CT)
+# Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.0 & Cheat Engine Table (.CT)
 
-Native in-game mod menu ([`winhttp.dll`](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest), zero `.exe`, native **EN | RU** header switch, Steam Deck / gamepad `L3 + R3`) and 12-script bilingual Cheat Engine table for **Warhammer 40,000: Dawn of War IV** single-player campaign and skirmish.
+Press `F1`, `F2`, `Insert`, or gamepad `L3 + R3` in single-player (verified on release build `6938.118397`). Available under [Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest):
+- **English (`DawnOfWar4-Cogitator-v2.0.zip`):** EN-only build (`VT 0/66`).
+- **Russian + English (`DawnOfWar4-Cogitator-RU-v2.0.zip`):** bilingual build (`VT 0/67`).
+- **Cheat Engine Table (`DawnOfWar4_RU_v1.3.CT`):** 12 standalone AOB scripts (`VT 0/61`).
 
-Verified on release build `6938.118397 (2026_11_delivery_release)`. All combat options start OFF and auto-disable in online multiplayer.
+![Imperium Cogitator v2.0 - Battlefield](docs/screenshots/v20_battle_en.png)
 
-Interface: EN / RU
+## Features (+26)
 
-## Features (Full v1.4)
+- **Resources & Army (8):** +2,500 Requisition, +2,500 Power, +100 Command Points, +1,000 Necron Dominion / Waaagh!, Infinite Resources auto-refill, Army Cap (`+50 / +100 / 9999`), Army Rank `+1`, Capture All Map Points.
+- **Combat, Balance & AI (10):** Full-Squad God Mode (`Alt+7`, keeps every model alive), Replenish Squads 100%, Revive Heroes, Army Damage (`1.0x..10.0x`), Army Armor (`1.0x..10.0x`), One-Hit Kill (`Alt+9`), Instant Build & Recruit (`Alt+5`), No Ability & Stratagem Cooldowns (`Alt+6`), Reveal Fog of War (`Alt+8`), Freeze Enemy AI & AI vs AI Spectator.
+- **Drop Bay & Camera (8):** 4 one-click Strike Forces (Space Marines, Necrons, Orks, Mechanicus), searchable 74-squad catalog across 5 factions (`x1 / x3 / x5` waves), Teleport & Convert Squad, 3.0x tactical camera & FOV `45..85`, FreeLook (`Alt+1`) & No Map Bounds (`Alt+2`), Hide HUD (`Alt+3`) & Photo Mode (`Alt+4`), Battle Speed (`0.25x..4x`), save backup & Army Painter root unlock.
+- **Dual Faction Frames:** Imperium Forged Reliquary and Necron Tomb Monolith switch automatically to match your faction in battle.
 
-- **Player Army Balance Lab (1.0x - 10.0x):** smooth Damage Multiplier and Armor Multiplier sliders for your army with clean rollback at `1.0x` or `Alt+0`.
-- **Battle Director 2.0 (74 Squads, 5 Factions):** 20 Space Marines (incl. Primarch Lion El'Jonson & Repulsor Executioner), 14 Adeptus Mechanicus (incl. Imperial Knight Castellan & Onager Dunecrawler), 20 Orks (incl. Gorkanaut & Gorgutz), 15 Necrons (incl. C'tan Shard of the Void Dragon & Monolith), and 5 Imperial Guard (incl. Rogal Dorn Battle Tank). Includes EN/RU search, mouse-wheel pagination, `x1 / x3 / x5` wave spawns for Player or AI, Veterancy `+1`, Teleport to Camera, Convert Squad, Kill/Remove, and Switch Side.
-- **All Faction Resources & Army Cap:** 1-click Requisition (`+2,500`), Power (`+2,500`), Command Points (`+100`), Necron Dominion / Waaagh! / Research (`+1,000`), Infinite Resources auto-refill, and Army Cap (`+50 / +100 / No Limit`).
-- **Full Sandbox & AI Control:** Full Army & Structure God Mode (`Alt+7`), One-Hit Kill (`Alt+9`), Instant Build/Recruit/Upgrades/Research at 1x (`Alt+5`), No Ability & Stratagem Cooldowns (`Alt+6`), Reveal Fog of War (`Alt+8`), Drain & Freeze AI Resources, Instant Point Capture, Unlock All Research, and True Downed Hero Revive with full army heal.
-- **Tactical RTS Camera & Cinema Mode:** `3.0x` zoom-out with automatic far-clip expansion, FOV `45..85`, FreeLook (`Alt+1`), Map Bounds Removal (`Alt+2`), Hide HUD (`Alt+3`), Photo Mode (`Alt+4`), frame stepping, `0.25x..4x` battle speed, Army Painter root scheme unlock, offline save backup, `80% / 100% / 125%` UI scale, and compact Mini-HUD.
-- **Cheat Engine Table v1.3 (`DawnOfWar4_RU_v1.3.CT`, Windows):** 12 independent reversible bilingual AOB scripts (Requisition `+2,500`, Power `+2,500`, Necron Dominion `+1,000`, Command Points `+100`, Infinite Resources, Army Cap `+100`, No Army Cap `9999`, God Mode, One-Hit Kill, Instant Squad Recruit, Camera `2.0x`, Battle Speed `2x`).
+| Imperium Reliquary (Battlefield) | Necron Tomb Monolith (Auto-Skin) |
+| :---: | :---: |
+| ![Imperium Reliquary Battlefield](docs/screenshots/v20_battle_en.png) | ![Necron Auto-Skin](docs/screenshots/v20_necron_en.png) |
+
+| Drop Bay (74 Squads, 5 Factions) | Tactical Camera 3.0x & Steam Deck 80% |
+| :---: | :---: |
+| ![Drop Bay 74 squads](docs/screenshots/v20_dropbay_en.png) | ![Steam Deck 80% scale](docs/screenshots/v20_deck80_en.png) |
 
 ## Install
 
-1. **Windows:** extract `DawnOfWar4\winhttp.dll` from `DawnOfWar4-Cogitator-Full-RU-v1.4.zip` next to `DawnOfWar4.exe`. Launch the game and press `F1` (`F2 / Insert / Home` or gamepad `L3 + R3`) in single-player. Delete `winhttp.dll` to uninstall.
-2. **Steam Deck / Linux (Proton):** run `sh install-steamdeck.sh --lang en` and add `WINEDLLOVERRIDES="winhttp=n,b" %command%` to Steam Launch Options.
-3. **Cheat Engine `.CT` (Windows):** open `DawnOfWar4_RU_v1.3.CT` in Cheat Engine 7.5+, attach to `DawnOfWar4.exe` while unpaused, and toggle scripts one by one (no `Ctrl+A`).
+1. **Windows:** close the game, extract `DawnOfWar4\winhttp.dll` next to `DawnOfWar4.exe`, launch single-player, and press `F1` (`Alt+0` resets all options; delete `winhttp.dll` to uninstall).
+2. **Steam Deck / Linux (Proton):** run `sh install-steamdeck.sh` and add `WINEDLLOVERRIDES="winhttp=n,b" %command%` to Steam Launch Options.
+3. **Cheat Engine `.CT`:** open `DawnOfWar4_RU_v1.3.CT` in Cheat Engine 7.5+, attach to `DawnOfWar4.exe` while unpaused, and toggle scripts one by one.
 
-## VirusTotal
+## VirusTotal & SHA-256
 
-- [DawnOfWar4-Cogitator-Full-RU-v1.4.zip (0/67)](https://www.virustotal.com/gui/file/d3671e32db30e2d9f733887132060804e6ad601a9de0f7177e27889887db66bb)
-- [DawnOfWar4_RU_v1.3.CT (0/61)](https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51)
-- [DawnOfWar4-CheatTable-RU-v1.3.zip (0/63)](https://www.virustotal.com/gui/file/07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f)
+| File | Result | SHA-256 | Report |
+| :--- | :---: | :--- | :--- |
+| `DawnOfWar4-Cogitator-v2.0.zip` (EN) | 0 / 66 | `dbc2b00630a69bc296a8c8caf9204925f99cfc4e5403673ca48cc43d50bfec4c` | [Open](https://www.virustotal.com/gui/file/dbc2b00630a69bc296a8c8caf9204925f99cfc4e5403673ca48cc43d50bfec4c) |
+| `DawnOfWar4-Cogitator-RU-v2.0.zip` (RU \| EN) | 0 / 67 | `10255c3cfda00022801bc94518997474880bc5ba51849ce69c3b5cc4cba95696` | [Open](https://www.virustotal.com/gui/file/10255c3cfda00022801bc94518997474880bc5ba51849ce69c3b5cc4cba95696) |
+| `DawnOfWar4_RU_v1.3.CT` (+12) | 0 / 61 | `d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51` | [Open](https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51) |
 
 Author: **neoru-droid**
 <!-- NEORU_EN_END -->
@@ -37,44 +46,38 @@ Author: **neoru-droid**
 
 <a id="ru"></a>
 
-# Warhammer 40,000: Dawn of War IV - «Тактический когитатор» v1.4 и таблица Cheat Engine (.CT)
+# Warhammer 40,000: Dawn of War IV - Когитатор Империума v2.0 и таблица Cheat Engine (.CT)
 
-Полный набор для одиночной кампании и схваток в **Warhammer 40,000: Dawn of War IV** (проверено на релизной сборке `6938.118397`, Windows и Steam Deck / Linux, встроенный переключатель языка `RU | EN` в шапке окна, `0 .exe`, автоотключение в мультиплеере).
+Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде в одиночной кампании и схватках (проверено на патче `6938.118397`). Все файлы в [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest).
 
-![Warhammer 40,000: Dawn of War IV - Тактический когитатор](docs/screenshots/cover_wide.png)
+![Когитатор Империума v2.0](docs/screenshots/v20_battle_ru.png)
 
-## Скачать
+## Функции (+26)
 
-- **Полная версия Full v1.4 (`DawnOfWar4-Cogitator-Full-RU-v1.4.zip`, `winhttp.dll`, `0 .exe`, `VT 0/67`)** и **Таблица Cheat Engine v1.3 (`DawnOfWar4_RU_v1.3.CT`, `DawnOfWar4-CheatTable-RU-v1.3.zip`, 12 скриптов, `VT 0/61`)** доступны в разделе [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest).
+- **Ресурсы и армия (8):** +2 500 Влияния, +2 500 Энергии, +100 Очков командования, +1 000 Господства Некронов / Waaagh!, автопополнение ресурсов, лимит армии (`+50 / +100 / 9999`), повышение ранга всей армии +1 и захват всех точек карты.
+- **Бой, мощь и ИИ (10):** бессмертие всего отряда (`Alt+7`, живы все бойцы и найм работает), пополнение отрядов 100%, воскрешение героев, множитель урона (`1.0x..10.0x`), множитель брони (`1.0x..10.0x`), ваншот врагов (`Alt+9`), мгновенная стройка и найм (`Alt+5`), без перезарядки умений и стратагем (`Alt+6`), снятие тумана войны (`Alt+8`), заморозка вражеского ИИ и режим зрителя ИИ против ИИ.
+- **Десант и камера (8):** 4 ударные группы в 1 клик (Космодесант, Некроны, Орки, Механикус), каталог 74 отрядов 5 фракций с волнами `x1 / x3 / x5`, телепорт и перехват отрядов, тактическая камера `3.0x` и FOV `45..85`, свободный наклон (`Alt+1`), снятие границ (`Alt+2`), чистый экран без интерфейса (`Alt+3`), фоторежим (`Alt+4`), скорость боя `0.25x..4x`, бэкап сейвов и правка схем орденов.
+- **Две фракционные рамы:** Когитатор Империума и Обелиск Некронов переключаются автоматически под выбранную фракцию.
+- **Таблица Cheat Engine v1.3 (+12):** `DawnOfWar4_RU_v1.3.CT` (Влияние, Энергия, Господство Некронов, Очки командования, автопополнение, лимит `+100` / `9999`, бессмертие, ваншот, мгновенный найм, камера `2.0x` и скорость `2x`).
 
-## Что внутри
+## Скриншоты v2.0
 
-1. **«Тактический когитатор» Full v1.4 (5 вкладок, `F1` или `L3 + R3`, Windows и Steam Deck):**
-   - **Лаборатория баланса армии (1.0x - 10.0x):** плавные ползунки множителя урона и множителя брони вашей армии с точным откатом при возврате на `1.0x` или по `Alt+0`.
-   - **Полная Песочница и контроль ИИ:** пополнение Влияния `+2 500`, Энергии `+2 500`, Очков командования `+100`, Господства Некронов / Waaagh! / Исследований `+1 000`, режим бесконечных ресурсов (автопополнение), лимит армии (`+50 / +100 / Без лимита`), неуязвимость всей армии и построек (`Alt+7`), ваншот вражеских отрядов и зданий (`Alt+9`), мгновенная стройка/найм/апгрейды и наука на `1x` (`Alt+5`), скиллы и стратагемы без КД (`Alt+6`), снятие тумана войны (`Alt+8`), заморозка и обнуление казны ИИ, мгновенный захват точек, открытие всех технологий и настоящее воскрешение павших героев с лечением армии.
-   - **Режиссёр боя 2.0 (74 отряда всех 5 фракций):** 20 Космодесанта (включая Примарха Льва Эль'Джонсона и Репульсор), 14 Механикус (включая Имперского Рыцаря Кастеляна и Онагра), 20 Орков (с Горканавтом и Горгутцем), 15 Некронов (с Драконом Пустоты и Монолитом) и 5 Имперской Гвардии (включая танк «Рогал Дорн»). Поиск RU/EN, пагинация с колесом мыши, высадка волнами `x1 / x3 / x5` за игрока или ИИ, ветеранство `+1`, телепорт к камере, захват отряда, добивание/удаление и смена стороны боя.
-   - **Камера, кино и удобство:** отдаление до `3.0x` с авторасширением дальности прорисовки, FOV `45..85`, свободный наклон (`Alt+1`), снятие границ карты (`Alt+2`), скрытие HUD (`Alt+3`), фоторежим (`Alt+4`), шаг кадра, темп `0.25x..4x`, правка родных схем орденов, бэкап сейвов, масштаб `80% / 100% / 125%`, мини-HUD и полный откат по `Alt+0`.
-2. **Таблица Cheat Engine v1.3 (`DawnOfWar4_RU_v1.3.CT`, Windows):** 12 независимых обратимых AOB-скриптов (`RU / EN`) на базе `GameAssembly.dll` (Влияние `+2 500`, Энергия `+2 500`, Господство Некронов `+1 000`, Очки командования `+100`, бесконечные ресурсы всех фракций, лимит армии `+100`, без лимита `9999`, неуязвимость игрока, ваншот врагов, мгновенный найм отрядов, камера `2.0x` и скорость боя `2x`).
+| Когитатор Империума (Бой) | Обелиск Некронов (Авто-тема) |
+| :---: | :---: |
+| ![Когитатор Империума - Бой](docs/screenshots/v20_battle_ru.png) | ![Обелиск Некронов](docs/screenshots/v20_necron_ru.png) |
 
-## Скриншоты из игры
+| Десант (4 ударные группы) | Каталог 74 отрядов 5 фракций |
+| :---: | :---: |
+| ![Десант 4 ударные группы](docs/screenshots/v20_dropbay_ru.png) | ![Каталог 74 отрядов](docs/screenshots/v20_catalog_ru.png) |
 
-![Тактический когитатор Full v1.4: Песочница, Господство Некронов и Лаборатория баланса 1x-10x поверх живого боя Некронов](docs/screenshots/full_sandbox.png)
-![Тактический когитатор Full v1.4: Режиссёр боя 2.0 на 74 отряда всех 5 фракций и волны x1/x3/x5](docs/screenshots/full_director.png)
-![Высаженные Имперский Рыцарь Кастелян, 3 танка «Рогал Дорн» и Примарх Лев с живым мини-HUD](docs/screenshots/full_dreadnought.png)
-![Таблица Cheat Engine v1.3 на 12 скриптов поверх живого боя за Некронов](docs/screenshots/ce_live.png)
-![Тактический когитатор: камера 2.4x, свободный наклон и снятие границ карты](docs/screenshots/lite_camera.png)
-![Тактический когитатор: чистый экран без интерфейса HUD по Alt+3](docs/screenshots/lite_no_hud.png)
+| Камера 3.0x и фоторежим | Таблица Cheat Engine v1.3 (+12) |
+| :---: | :---: |
+| ![Тактическая камера 3.0x](docs/screenshots/v20_camera_ru.png) | ![Таблица Cheat Engine v1.3](docs/screenshots/ce_live.png) |
 
 ## Установка
 
-- **Windows:** распакуйте `DawnOfWar4\winhttp.dll` из `DawnOfWar4-Cogitator-Full-RU-v1.4.zip` рядом с `DawnOfWar4.exe`. В одиночном бою нажмите `F1` (или `L3 + R3` на геймпаде). Для удаления просто уберите `winhttp.dll`.
-- **Steam Deck / Linux:** выполните `sh install-steamdeck.sh` и добавьте в параметры запуска Steam строку `WINEDLLOVERRIDES="winhttp=n,b" %command%`.
-- **Таблица Cheat Engine:** откройте `DawnOfWar4_RU_v1.3.CT` в Cheat Engine 7.5+, выберите процесс `DawnOfWar4.exe` (игра снята с паузы) и включайте скрипты по одному.
-
-## VirusTotal
-
-- [Когитатор Full v1.4 .zip (`0/67`)](https://www.virustotal.com/gui/file/d3671e32db30e2d9f733887132060804e6ad601a9de0f7177e27889887db66bb)
-- [Таблица .CT v1.3 (`0/61`)](https://www.virustotal.com/gui/file/d2c02e675068dc126909038cbad67c43667b545af968809e9f94e17728572a51)
-- [Таблица .CT v1.3 .zip (`0/63`)](https://www.virustotal.com/gui/file/07aff3ccaa6a2504400d016721f7643e18c3a1aa19fe11f8277fcc9a9eb12f9f)
+1. **Windows:** закройте игру, скопируйте `DawnOfWar4\winhttp.dll` из `DawnOfWar4-Cogitator-RU-v2.0.zip` рядом с `DawnOfWar4.exe`, запустите игру и нажмите `F1` (`Alt+0` откатывает настройки; для удаления уберите `winhttp.dll`).
+2. **Steam Deck / Linux:** выполните `sh install-steamdeck.sh` и добавьте `WINEDLLOVERRIDES="winhttp=n,b" %command%` в параметры запуска Steam.
+3. **Таблица Cheat Engine:** откройте `DawnOfWar4_RU_v1.3.CT` в Cheat Engine 7.5+, выберите `DawnOfWar4.exe` (не на паузе) и включайте скрипты по одному.
 
 Автор: **neoru-droid**
