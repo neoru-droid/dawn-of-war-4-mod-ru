@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.3.1 & Cheat Engine Table (.CT)
 
@@ -71,7 +71,7 @@ Author: **neoru-droid**
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Warhammer 40,000: Dawn of War IV - Когитатор Империума v2.3.1 и таблица Cheat Engine (.CT)
 
