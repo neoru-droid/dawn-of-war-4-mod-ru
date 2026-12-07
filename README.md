@@ -1,11 +1,15 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dawn-of-war-4/)
 
 # Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.3.1 & Cheat Engine Table (.CT)
 
 Single-player battlefield overlay and sandbox tool (`winhttp.dll`) verified on Hotfix 1.0.3 (`7015.119086`), plus a standalone Cheat Engine table (`.CT`). Open with `F1`, `F2`, `Insert`, or gamepad `L3 + R3` (`Alt+0` resets all active options). If the game runs in Exclusive Fullscreen, pressing `F1` automatically switches it to Borderless Window so the overlay renders cleanly. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
 
-Downloads in [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest):
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/dawn-of-war-4/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
+
+Included packages:
 - **English (`DawnOfWar4-Cogitator-v2.3.1.zip`)**: English-only build.
 - **Bilingual (`DawnOfWar4-Cogitator-RU-v2.3.1.zip`)**: Russian and English build with language switch.
 - **Cheat Engine Table (`DawnOfWar4_RU_v1.4.1.CT`)**: standalone AOB scripts for Cheat Engine `7.5+`.
@@ -63,7 +67,6 @@ Open `DawnOfWar4_RU_v1.4.1.CT` in Cheat Engine `7.5+`, attach to `DawnOfWar4.exe
 
 - [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest)
 - [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/dawn-of-war-4/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (optional voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -77,7 +80,9 @@ Author: **neoru-droid**
 
 Сделал боевой когитатор и песочницу (`winhttp.dll`) для одиночной кампании и схваток (проверено на патче `7015.119086`, Hotfix 1.0.3), плюс отдельную таблицу Cheat Engine. Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде (`Alt+0` сбрасывает все включённые пункты). Если игра запущена в эксклюзивном полном экране, при первом нажатии `F1` она сама переключится в режим «Окно без рамки», чтобы оверлей был виден поверх игры. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
 
-Все файлы лежат в [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest).
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dawn-of-war-4/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Когитатор Империума v2.3.1 в бою](docs/screenshots/v20_battle_ru.png)
 
