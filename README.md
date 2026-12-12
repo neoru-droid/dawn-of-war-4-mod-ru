@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dawn-of-war-4/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/dawn-of-war-4/)
 
 # Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.4 & Cheat Engine Table (.CT v2.1)
 
 Single-player battlefield overlay and sandbox tool (`winhttp.dll`) updated for `7087.119646` (`2026_12_delivery_patch1`), plus standalone Lua-UI Cheat Engine tables (`.CT v2.1`). Open the overlay with `F1`, `F2`, `Insert`, or gamepad `L3 + R3` (`Alt+0` resets all active options). If the game runs in Exclusive Fullscreen, pressing `F1` automatically switches it to Borderless Window so the overlay renders cleanly. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/dawn-of-war-4/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/dawn-of-war-4/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
 
@@ -68,7 +68,7 @@ Open `DawnOfWar4_v2.1.CT` (English) or `DawnOfWar4_RU_v2.1.CT` (Russian) in Chea
 ## Links
 
 - [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest)
-- [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/dawn-of-war-4/)
+- [Game page with demo video and screenshots](https://neoru-droid.com/en/games/dawn-of-war-4/)
 - [Boosty (optional voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -82,7 +82,7 @@ Author: **neoru-droid**
 
 Сделал боевой когитатор и песочницу (`winhttp.dll`) для одиночной кампании и схваток (обновлено под патч `7087.119646`), плюс отдельную таблицу Cheat Engine `.CT v2.1` с визуальным пультом Ауспикатора. Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде (`Alt+0` сбрасывает все включённые пункты). Если игра запущена в эксклюзивном полном экране, при первом нажатии `F1` она сама переключится в режим «Окно без рамки», чтобы оверлей был виден поверх игры. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dawn-of-war-4/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/dawn-of-war-4/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -135,7 +135,7 @@ Author: **neoru-droid**
 ## Ссылки
 
 - [Скачать в GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest)
-- [Страница игры с видео-демо и скриншотами](https://neoru-droid.github.io/games/dawn-of-war-4/)
+- [Страница игры с видео-демо и скриншотами](https://neoru-droid.com/games/dawn-of-war-4/)
 - [Telegram @neoru_droid - обновления и фиксы под патчи](https://t.me/neoru_droid)
 - [Поддержать проект на Boosty (добровольно)](https://boosty.to/cd_tixo)
 
