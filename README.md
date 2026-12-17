@@ -1,18 +1,25 @@
+<!-- neoru:ea-update:start -->
+> **Update v3.0** is in Early Access until Jan 17, 2027: [details and live demo](https://neoru-droid.com/en/games/dawn-of-war-4/) (stable v2.4 below remains free).
+>
+> **Обновление v3.0** в раннем доступе до 17.01.2027: [подробности и видео-демо на сайте](https://neoru-droid.com/games/dawn-of-war-4/) (стабильная v2.4 ниже доступна бесплатно).
+<!-- neoru:ea-update:end -->
+
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/dawn-of-war-4/)
 
-# Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.4 & Cheat Engine Table (.CT v2.1)
+# Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.4 & Cheat Engine Table (.CT v3.0)
 
-Single-player battlefield overlay and sandbox tool (`winhttp.dll`) updated for `7087.119646` (`2026_12_delivery_patch1`), plus standalone Lua-UI Cheat Engine tables (`.CT v2.1`). Open the overlay with `F1`, `F2`, `Insert`, or gamepad `L3 + R3` (`Alt+0` resets all active options). If the game runs in Exclusive Fullscreen, pressing `F1` automatically switches it to Borderless Window so the overlay renders cleanly. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
+Single-player battlefield overlay and sandbox tool (`winhttp.dll`) updated for `7087.119646` (`2026_12_delivery_patch1`), plus free standalone Cheat Engine tables (`.CT v3.0`: Plain and 4-skin LuaUI Auspicator). Open the overlay with `F1`, `F2`, `Insert`, or gamepad `L3 + R3` (`Alt+0` resets all active options). If the game runs in Exclusive Fullscreen, pressing `F1` automatically switches it to Borderless Window so the overlay renders cleanly.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/dawn-of-war-4/)**
+**[Video demo, screenshots & v3.0 showcase page](https://neoru-droid.com/en/games/dawn-of-war-4/)**
 
-Mirror: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
+Mirror: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Optional support & Early Access: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5)
 
-Included packages:
-- **English (`DawnOfWar4-Cogitator-v2.4.zip`)**: English-only build.
-- **Bilingual (`DawnOfWar4-Cogitator-RU-v2.4.zip`)**: Russian and English build with live language toggle.
-- **Cheat Engine Table EN (`DawnOfWar4_v2.1.CT`) & RU (`DawnOfWar4_RU_v2.1.CT` / `DawnOfWar4-CheatTable-RU-v2.1.zip`)**: Lua-UI Auspicator tables with dual Imperium/Necron tactile skins and 74-squad Drop Bay for Cheat Engine `7.4+` / `7.5+` / `7.6+`.
+Included open packages:
+- **English (`DawnOfWar4-Cogitator-v2.4.zip`)**: English-only v2.4 build.
+- **Bilingual (`DawnOfWar4-Cogitator-RU-v2.4.zip`)**: Russian and English v2.4 build with live language toggle.
+- **Plain Cheat Engine Table (`DawnOfWar4_v3.0.CT`)**: clean Lua-free table with editable Float income multiplier, fixed for Cheat Engine `7.4 / 7.5 / 7.6+` and the Ork Campaign Waaagh resource crash.
+- **LuaUI Cheat Engine Table EN (`DawnOfWar4_LuaUI_v3.0.CT`) & RU (`DawnOfWar4_RU_v3.0.CT` / `DawnOfWar4-CheatTable-RU-v3.0.zip`)**: Auspicator deck with 4 embedded native faction skins (Imperium, Orks, Necrons, Mechanicus), side dock mode, and 74-squad Drop Bay.
 
 ![Imperium Cogitator v2.4 over a live battlefield](docs/screenshots/v20_battle_en.png)
 
@@ -22,7 +29,7 @@ Included packages:
 - **Combat, Balance & AI**: full-squad god mode (keeps every model alive while recruitment keeps working), replenish squads to 100%, revive heroes, army damage and armor multipliers (`1.0x` to `10.0x`), one-hit kill, instant build and recruit, no ability or stratagem cooldowns, reveal fog of war, freeze enemy AI, and AI vs AI spectator mode (inherits the match AI difficulty from `VeryEasy` to `VeryHard`).
 - **Drop Bay & Camera**: strike force presets for Space Marines, Necrons, Orks, and Mechanicus, searchable squad spawner across 5 factions (`x1 / x3 / x5` waves), teleport and convert squad, tactical camera zoom up to `3.0x` and FOV `45..85`, free look, no map bounds, hide HUD and photo mode, battle speed (`0.25x..4x`), save backup, and Army Painter root unlock.
 - **Faction Frames**: Imperium Forged Reliquary and Necron Tomb Monolith switch automatically to match your faction in battle.
-- **v2.4 & .CT v2.1 Update (`7087.119646`)**: updated active unit selection reading to `LocalSelectionState` after the Steam patch so teleport and convert continue to work on selected squads, added direct Showcase and voluntary support buttons in the RU build's info tile, upgraded `.CT` to `v2.1` with dual embedded skins, Cheat Engine `7.4+` assembly fixes, DPI-safe UI text scaling, and Spawner coexistence while Battle Speed `2x` is active.
+- **Free `.CT v3.0` Update (`7087.119646`, CE `7.4 / 7.5 / 7.6+`)**: fixed script activation on Cheat Engine `7.5/7.6+` and the Ork Campaign crash on Waaagh resources, added an editable Float income multiplier to the plain table, and upgraded the LuaUI Auspicator to 4 embedded native faction skins (`43/43` verified live in Cheat Engine `7.6`).
 
 ## Screenshots
 
@@ -30,9 +37,9 @@ Included packages:
 | :---: | :---: |
 | ![Imperium Reliquary overlay in battle](docs/screenshots/v20_battle_en.png) | ![Necron Tomb Monolith auto-skin in battle](docs/screenshots/v20_necron_en.png) |
 
-| Drop Bay Squad Spawner | Tactical Camera 3.0x & Steam Deck 80% |
+| Drop Bay Squad Spawner | Cheat Engine .CT v3.0 LuaUI (4 Native Skins) |
 | :---: | :---: |
-| ![Drop Bay squad spawner across 5 factions](docs/screenshots/v20_dropbay_en.png) | ![Tactical camera and Steam Deck 80% scale](docs/screenshots/v20_deck80_en.png) |
+| ![Drop Bay squad spawner across 5 factions](docs/screenshots/v20_dropbay_en.png) | ![Cheat Engine .CT v3.0 LuaUI](docs/screenshots/ce_live_en.png) |
 
 ## Install
 
@@ -52,8 +59,8 @@ Included packages:
 ### Uninstall
 Delete `winhttp.dll` from the `DawnOfWar4` folder. Original game files remain untouched.
 
-### Cheat Engine Table (.CT v2.1)
-Open `DawnOfWar4_v2.1.CT` (English) or `DawnOfWar4_RU_v2.1.CT` (Russian) in Cheat Engine `7.4+`, attach to `DawnOfWar4.exe` while unpaused in single-player battle, and allow the table Lua script for the Auspicator control deck.
+### Cheat Engine Tables (.CT v3.0)
+Open `DawnOfWar4_v3.0.CT` (Plain, no Lua UI), `DawnOfWar4_LuaUI_v3.0.CT` (English LuaUI), or `DawnOfWar4_RU_v3.0.CT` (Russian LuaUI) in Cheat Engine `7.4+ / 7.5+ / 7.6+` while unpaused in single-player battle and attach to `DawnOfWar4.exe`.
 
 ## VirusTotal & SHA-256
 
@@ -61,15 +68,16 @@ Open `DawnOfWar4_v2.1.CT` (English) or `DawnOfWar4_RU_v2.1.CT` (Russian) in Chea
 | :--- | :---: | :--- | :--- |
 | `DawnOfWar4-Cogitator-v2.4.zip` (English) | 0 / 67 | `cdc97938fc79e7f25aa4e3d7eb161541ba275f4fbd37ab9e38782a46ac3c6bae` | [Open](https://www.virustotal.com/gui/file/cdc97938fc79e7f25aa4e3d7eb161541ba275f4fbd37ab9e38782a46ac3c6bae) |
 | `DawnOfWar4-Cogitator-RU-v2.4.zip` (Bilingual) | 0 / 67 | `15967148ae97b15a2ff0b53210749cd29bcbc1d1b8ccc4f1a7351707c3ba15b3` | [Open](https://www.virustotal.com/gui/file/15967148ae97b15a2ff0b53210749cd29bcbc1d1b8ccc4f1a7351707c3ba15b3) |
-| `DawnOfWar4_RU_v2.1.CT` | 0 / 59 | `cdce1d9917f9529eea283f6f2d784b3727c9867f3434ced053c3ab20402d7e17` | [Open](https://www.virustotal.com/gui/file/cdce1d9917f9529eea283f6f2d784b3727c9867f3434ced053c3ab20402d7e17) |
-| `DawnOfWar4_v2.1.CT` | 0 / 57 | `3509f3a8aa41a513d99d86c1aae3d4116e9b1723637b2f359fbb095ffae66feb` | [Open](https://www.virustotal.com/gui/file/3509f3a8aa41a513d99d86c1aae3d4116e9b1723637b2f359fbb095ffae66feb) |
-| `DawnOfWar4-CheatTable-RU-v2.1.zip` | 0 / 64 | `4a0c36ed408297071ce3228b0b1c603438b249eccdb88ef0718300e50139ccef` | [Open](https://www.virustotal.com/gui/file/4a0c36ed408297071ce3228b0b1c603438b249eccdb88ef0718300e50139ccef) |
+| `DawnOfWar4_v3.0.CT` (Plain EN) | 0 / 44 | `53e4c9245eede8bacff5006306497303ac88f5e7bda663595a4a547bf9ce57c6` | [Open](https://www.virustotal.com/gui/file/53e4c9245eede8bacff5006306497303ac88f5e7bda663595a4a547bf9ce57c6) |
+| `DawnOfWar4_LuaUI_v3.0.CT` (LuaUI EN) | 0 / 56 | `a8ce395b0990d1f5896e6d17bcdceae159c78c0a79b7b3852a3bc8c3599ca5cd` | [Open](https://www.virustotal.com/gui/file/a8ce395b0990d1f5896e6d17bcdceae159c78c0a79b7b3852a3bc8c3599ca5cd) |
+| `DawnOfWar4_RU_v3.0.CT` (LuaUI RU) | 0 / 59 | `a0579e6b17375986b9ed06a352c6f3e585a6260abea19e1eb1f6fe0c6e859fc5` | [Open](https://www.virustotal.com/gui/file/a0579e6b17375986b9ed06a352c6f3e585a6260abea19e1eb1f6fe0c6e859fc5) |
+| `DawnOfWar4-CheatTable-RU-v3.0.zip` | 0 / 62 | `511ab24178f41abfab526949884c6f152e1d8b286d64ac25eff0f5a959cf3f18` | [Open](https://www.virustotal.com/gui/file/511ab24178f41abfab526949884c6f152e1d8b286d64ac25eff0f5a959cf3f18) |
 
 ## Links
 
 - [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest)
 - [Game page with demo video and screenshots](https://neoru-droid.com/en/games/dawn-of-war-4/)
-- [Boosty (optional voluntary support)](https://boosty.to/cd_tixo)
+- [Boosty (optional voluntary support & Early Access)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
 <!-- NEORU_EN_END -->
@@ -78,24 +86,22 @@ Author: **neoru-droid**
 
 <a id="user-content-ru"></a>
 
-# Warhammer 40,000: Dawn of War IV - Когитатор Империума v2.4 и таблица Cheat Engine (.CT v2.1)
+# Warhammer 40,000: Dawn of War IV - Когитатор Империума v2.4 и таблица Cheat Engine (.CT v3.0)
 
-Сделал боевой когитатор и песочницу (`winhttp.dll`) для одиночной кампании и схваток (обновлено под патч `7087.119646`), плюс отдельную таблицу Cheat Engine `.CT v2.1` с визуальным пультом Ауспикатора. Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде (`Alt+0` сбрасывает все включённые пункты). Если игра запущена в эксклюзивном полном экране, при первом нажатии `F1` она сама переключится в режим «Окно без рамки», чтобы оверлей был виден поверх игры. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
+Сделал боевой когитатор и песочницу (`winhttp.dll`) для одиночной кампании и схваток (обновлено под патч `7087.119646`), плюс бесплатный комплект таблиц Cheat Engine `.CT v3.0` (плоская таблица и визуальный пульт Ауспикатора с 4 нативными скинами). Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде (`Alt+0` сбрасывает все включённые пункты). Если игра запущена в эксклюзивном полном экране, при первом нажатии `F1` она сама переключится в режим «Окно без рамки», чтобы оверлей был виден поверх игры.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/dawn-of-war-4/)**
+**[Видео-демо, скриншоты и подробности v3.0 на витрине](https://neoru-droid.com/games/dawn-of-war-4/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Когитатор Империума v2.4 в бою](docs/screenshots/v20_battle_ru.png)
 
-## Что умеет Когитатор
+## Что умеет Когитатор (открытая v2.4) и таблица .CT v3.0
 
 - **Ресурсы и армия:** `+2 500` Влияния, `+2 500` Энергии, `+100` Очков командования, `+1 000` Господства Некронов / Waaagh!, автопополнение ресурсов, расширение лимита армии (`+50 / +100 / 9999`), повышение ранга армии на `+1` и захват всех точек карты.
 - **Бой, баланс и ИИ:** бессмертие всего отряда (враги продолжают атаковать, все бойцы живы, найм не ломается), пополнение отрядов до 100%, воскрешение героев, множители урона и брони (`1.0x..10.0x`), убийство с удара, мгновенная стройка и найм, отсутствие перезарядки умений и стратагем, снятие тумана войны, заморозка вражеского ИИ и режим зрителя «ИИ против ИИ» (подхватывает сложность боя от Очень лёгкой до Очень высокой).
 - **Десант и камера:** готовые ударные группы для Космодесанта, Некронов, Орков и Механикус, каталог отрядов 5 фракций с волнами `x1 / x3 / x5`, телепорт и перехват отрядов, тактическая камера `3.0x` и FOV `45..85`, свободный наклон, снятие границ карты, скрытие HUD и фоторежим, скорость боя `0.25x..4x`, бэкап сейвов и разблокировка корня схем орденов.
-- **Фракционные рамы:** Когитатор Империума и Обелиск Некронов переключаются сами под твою фракцию в бою.
-- **Что обновил в v2.4 и .CT v2.1 (под патч 7087.119646):** перевёл чтение выбранных юнитов на новую структуру `LocalSelectionState` после обновления игры (телепорт и перехват отряда снова срабатывают без сбоев), добавил во вкладку «Камера / О моде» быстрые кнопки `GitHub`, `Витрина` и `Донат`, а также обновил таблицу `.CT` до `v2.1`: двойной визуальный пульт со скинами Империума и Некронов, совместимость с Cheat Engine `7.4+`, корректный масштаб шрифтов при DPI Windows и совместная работа десанта 74 отрядов со скоростью боя `2x`.
-- **Таблица Cheat Engine (`DawnOfWar4_RU_v2.1.CT`):** Lua-пульт с множителями дохода (`1x..INF`, только игрок), быстрыми выдачами ресурсов, 7 боевыми директивами (`Num 1..7`) и орбитальным десантом 74 отрядов всех 5 фракций.
+- **Бесплатная таблица Cheat Engine (`.CT v3.0`, проверено 43/43 в CE 7.6):** починил активацию скриптов в Cheat Engine `7.5/7.6+` и закрыл вылет в кампании Орков на ресурсах Waaagh, добавил редактируемое поле множителя дохода в плоскую таблицу и обновил визуальный Lua-пульт до 4 нативных скинов фракций (Империум, Орки, Некроны, Механикус) с десантом 74 отрядов.
 
 ## Скриншоты
 
@@ -103,13 +109,9 @@ Author: **neoru-droid**
 | :---: | :---: |
 | ![Когитатор Империума - вкладка боя](docs/screenshots/v20_battle_ru.png) | ![Обелиск Некронов в бою](docs/screenshots/v20_necron_ru.png) |
 
-| Десант (ударные группы) | Каталог отрядов 5 фракций |
+| Десант (ударные группы) | Таблица Cheat Engine .CT v3.0 (4 скина) |
 | :---: | :---: |
-| ![Десант - ударные группы](docs/screenshots/v20_dropbay_ru.png) | ![Каталог отрядов с поиском](docs/screenshots/v20_catalog_ru.png) |
-
-| Тактическая камера 3.0x и фоторежим | Таблица Cheat Engine v2.1 |
-| :---: | :---: |
-| ![Тактическая камера 3.0x](docs/screenshots/v20_camera_ru.png) | ![Таблица Cheat Engine v2.1 в работе](docs/screenshots/ce_live.png) |
+| ![Десант - ударные группы](docs/screenshots/v20_dropbay_ru.png) | ![Таблица Cheat Engine v3.0 в работе](docs/screenshots/ce_live.png) |
 
 ## Установка и удаление
 
@@ -129,14 +131,14 @@ Author: **neoru-droid**
 ### Удаление
 Удали `winhttp.dll` из папки `DawnOfWar4`. Файлы самой игры не меняются.
 
-### Таблица Cheat Engine (.CT v2.1)
-Открой `DawnOfWar4_RU_v2.1.CT` в Cheat Engine `7.4+` в одиночном бою (не на паузе), разреши запуск встроенного Lua-скрипта таблицы - пульт сам подключится к `DawnOfWar4.exe`.
+### Таблица Cheat Engine (.CT v3.0)
+Открой `DawnOfWar4_RU_v3.0.CT` (из `DawnOfWar4-CheatTable-RU-v3.0.zip`) в Cheat Engine `7.4+ / 7.5+ / 7.6+` в одиночном бою (не на паузе), разреши запуск встроенного Lua-скрипта таблицы - пульт сам подключится к `DawnOfWar4.exe`.
 
 ## Ссылки
 
 - [Скачать в GitHub Releases](https://github.com/neoru-droid/dawn-of-war-4-mod-ru/releases/latest)
 - [Страница игры с видео-демо и скриншотами](https://neoru-droid.com/games/dawn-of-war-4/)
 - [Telegram @neoru_droid - обновления и фиксы под патчи](https://t.me/neoru_droid)
-- [Поддержать проект на Boosty (добровольно)](https://boosty.to/cd_tixo)
+- [Поддержать проект на Boosty](https://boosty.to/cd_tixo)
 
 Автор: **neoru-droid**
