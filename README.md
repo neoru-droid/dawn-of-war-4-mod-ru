@@ -9,7 +9,7 @@
 
 # Warhammer 40,000: Dawn of War IV - Imperium Cogitator v2.4 & Cheat Engine Table (.CT v3.0)
 
-Single-player battlefield overlay and sandbox tool (`winhttp.dll`) updated for `7087.119646` (`2026_12_delivery_patch1`), plus free standalone Cheat Engine tables (`.CT v3.0`: Plain and 4-skin LuaUI Auspicator). Open the overlay with `F1`, `F2`, `Insert`, or gamepad `L3 + R3` (`Alt+0` resets all active options). If the game runs in Exclusive Fullscreen, pressing `F1` automatically switches it to Borderless Window so the overlay renders cleanly.
+Single-player battlefield overlay and sandbox tool (`winhttp.dll`), plus free standalone Cheat Engine tables (`.CT v3.0`: Plain and 4-skin LuaUI Auspicator, updated for `1.0.8+7153.120364` / Steam BuildID `27447005`, branch `2026_12_delivery_patch2`). Open the overlay with `F1`, `F2`, `Insert`, or gamepad `L3 + R3` (`Alt+0` resets all active options). If the game runs in Exclusive Fullscreen, pressing `F1` automatically switches it to Borderless Window so the overlay renders cleanly.
 
 **[Video demo, screenshots & v3.0 showcase page](https://neoru-droid.com/en/games/dawn-of-war-4/)**
 
@@ -29,7 +29,7 @@ Included open packages:
 - **Combat, Balance & AI**: full-squad god mode (keeps every model alive while recruitment keeps working), replenish squads to 100%, revive heroes, army damage and armor multipliers (`1.0x` to `10.0x`), one-hit kill, instant build and recruit, no ability or stratagem cooldowns, reveal fog of war, freeze enemy AI, and AI vs AI spectator mode (inherits the match AI difficulty from `VeryEasy` to `VeryHard`).
 - **Drop Bay & Camera**: strike force presets for Space Marines, Necrons, Orks, and Mechanicus, searchable squad spawner across 5 factions (`x1 / x3 / x5` waves), teleport and convert squad, tactical camera zoom up to `3.0x` and FOV `45..85`, free look, no map bounds, hide HUD and photo mode, battle speed (`0.25x..4x`), save backup, and Army Painter root unlock.
 - **Faction Frames**: Imperium Forged Reliquary and Necron Tomb Monolith switch automatically to match your faction in battle.
-- **Free `.CT v3.0` Update (`7087.119646`, CE `7.4 / 7.5 / 7.6+`)**: fixed script activation on Cheat Engine `7.5/7.6+` and the Ork Campaign crash on Waaagh resources, added an editable Float income multiplier to the plain table, and upgraded the LuaUI Auspicator to 4 embedded native faction skins (`43/43` verified live in Cheat Engine `7.6`).
+- **Free `.CT v3.0` Update (`1.0.8+7153.120364` / BuildID `27447005`, CE `7.4 / 7.5 / 7.6+`)**: updated resource AOB signatures for the `2026_12_delivery_patch2` Steam patch, fixed script activation on Cheat Engine `7.5/7.6+` and the Ork Campaign crash on Waaagh resources, added an editable Float income multiplier to the plain table, and upgraded the LuaUI Auspicator to 4 embedded native faction skins (`43/43` verified live in Cheat Engine `7.6`).
 
 ## Screenshots
 
@@ -68,10 +68,10 @@ Open `DawnOfWar4_v3.0.CT` (Plain, no Lua UI), `DawnOfWar4_LuaUI_v3.0.CT` (Englis
 | :--- | :---: | :--- | :--- |
 | `DawnOfWar4-Cogitator-v2.4.zip` (English) | 0 / 67 | `cdc97938fc79e7f25aa4e3d7eb161541ba275f4fbd37ab9e38782a46ac3c6bae` | [Open](https://www.virustotal.com/gui/file/cdc97938fc79e7f25aa4e3d7eb161541ba275f4fbd37ab9e38782a46ac3c6bae) |
 | `DawnOfWar4-Cogitator-RU-v2.4.zip` (Bilingual) | 0 / 67 | `15967148ae97b15a2ff0b53210749cd29bcbc1d1b8ccc4f1a7351707c3ba15b3` | [Open](https://www.virustotal.com/gui/file/15967148ae97b15a2ff0b53210749cd29bcbc1d1b8ccc4f1a7351707c3ba15b3) |
-| `DawnOfWar4_v3.0.CT` (Plain EN) | 0 / 44 | `53e4c9245eede8bacff5006306497303ac88f5e7bda663595a4a547bf9ce57c6` | [Open](https://www.virustotal.com/gui/file/53e4c9245eede8bacff5006306497303ac88f5e7bda663595a4a547bf9ce57c6) |
-| `DawnOfWar4_LuaUI_v3.0.CT` (LuaUI EN) | 0 / 56 | `a8ce395b0990d1f5896e6d17bcdceae159c78c0a79b7b3852a3bc8c3599ca5cd` | [Open](https://www.virustotal.com/gui/file/a8ce395b0990d1f5896e6d17bcdceae159c78c0a79b7b3852a3bc8c3599ca5cd) |
-| `DawnOfWar4_RU_v3.0.CT` (LuaUI RU) | 0 / 59 | `a0579e6b17375986b9ed06a352c6f3e585a6260abea19e1eb1f6fe0c6e859fc5` | [Open](https://www.virustotal.com/gui/file/a0579e6b17375986b9ed06a352c6f3e585a6260abea19e1eb1f6fe0c6e859fc5) |
-| `DawnOfWar4-CheatTable-RU-v3.0.zip` | 0 / 62 | `511ab24178f41abfab526949884c6f152e1d8b286d64ac25eff0f5a959cf3f18` | [Open](https://www.virustotal.com/gui/file/511ab24178f41abfab526949884c6f152e1d8b286d64ac25eff0f5a959cf3f18) |
+| `DawnOfWar4_v3.0.CT` (Plain EN) | 0 / 61 | `8e9c1fde52d6a9b3c80d8f8cdecd662288d765b595cb237ce8cfbf7422d9676d` | [Open](https://www.virustotal.com/gui/file/8e9c1fde52d6a9b3c80d8f8cdecd662288d765b595cb237ce8cfbf7422d9676d) |
+| `DawnOfWar4_LuaUI_v3.0.CT` (LuaUI EN) | 0 / 51 | `2f521ac3f17a109480f3cb628487f99f179b7d237cea01cc3930d4a9f3d8b26d` | [Open](https://www.virustotal.com/gui/file/2f521ac3f17a109480f3cb628487f99f179b7d237cea01cc3930d4a9f3d8b26d) |
+| `DawnOfWar4_RU_v3.0.CT` (LuaUI RU) | 0 / 60 | `faeacfbd7c3dc590b20ea2cf331aeaa9be40d9b962087ffb6fe3eb8f2240d0fc` | [Open](https://www.virustotal.com/gui/file/faeacfbd7c3dc590b20ea2cf331aeaa9be40d9b962087ffb6fe3eb8f2240d0fc) |
+| `DawnOfWar4-CheatTable-RU-v3.0.zip` | 0 / 64 | `7ea7662adac9f78857093cc1887daf29c809d656ecc5b6e6e223a656ce2921fa` | [Open](https://www.virustotal.com/gui/file/7ea7662adac9f78857093cc1887daf29c809d656ecc5b6e6e223a656ce2921fa) |
 
 ## Links
 
@@ -88,7 +88,7 @@ Author: **neoru-droid**
 
 # Warhammer 40,000: Dawn of War IV - Когитатор Империума v2.4 и таблица Cheat Engine (.CT v3.0)
 
-Сделал боевой когитатор и песочницу (`winhttp.dll`) для одиночной кампании и схваток (обновлено под патч `7087.119646`), плюс бесплатный комплект таблиц Cheat Engine `.CT v3.0` (плоская таблица и визуальный пульт Ауспикатора с 4 нативными скинами). Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде (`Alt+0` сбрасывает все включённые пункты). Если игра запущена в эксклюзивном полном экране, при первом нажатии `F1` она сама переключится в режим «Окно без рамки», чтобы оверлей был виден поверх игры.
+Сделал боевой когитатор и песочницу (`winhttp.dll`) для одиночной кампании и схваток, плюс бесплатный комплект таблиц Cheat Engine `.CT v3.0` (плоская таблица и визуальный пульт Ауспикатора с 4 нативными скинами, обновлено под патч `1.0.8+7153.120364`, Steam BuildID `27447005`). Открывается по `F1`, `F2`, `Insert` или `L3 + R3` на геймпаде (`Alt+0` сбрасывает все включённые пункты). Если игра запущена в эксклюзивном полном экране, при первом нажатии `F1` она сама переключится в режим «Окно без рамки», чтобы оверлей был виден поверх игры.
 
 **[Видео-демо, скриншоты и подробности v3.0 на витрине](https://neoru-droid.com/games/dawn-of-war-4/)**
 
@@ -101,7 +101,7 @@ Author: **neoru-droid**
 - **Ресурсы и армия:** `+2 500` Влияния, `+2 500` Энергии, `+100` Очков командования, `+1 000` Господства Некронов / Waaagh!, автопополнение ресурсов, расширение лимита армии (`+50 / +100 / 9999`), повышение ранга армии на `+1` и захват всех точек карты.
 - **Бой, баланс и ИИ:** бессмертие всего отряда (враги продолжают атаковать, все бойцы живы, найм не ломается), пополнение отрядов до 100%, воскрешение героев, множители урона и брони (`1.0x..10.0x`), убийство с удара, мгновенная стройка и найм, отсутствие перезарядки умений и стратагем, снятие тумана войны, заморозка вражеского ИИ и режим зрителя «ИИ против ИИ» (подхватывает сложность боя от Очень лёгкой до Очень высокой).
 - **Десант и камера:** готовые ударные группы для Космодесанта, Некронов, Орков и Механикус, каталог отрядов 5 фракций с волнами `x1 / x3 / x5`, телепорт и перехват отрядов, тактическая камера `3.0x` и FOV `45..85`, свободный наклон, снятие границ карты, скрытие HUD и фоторежим, скорость боя `0.25x..4x`, бэкап сейвов и разблокировка корня схем орденов.
-- **Бесплатная таблица Cheat Engine (`.CT v3.0`, проверено 43/43 в CE 7.6):** починил активацию скриптов в Cheat Engine `7.5/7.6+` и закрыл вылет в кампании Орков на ресурсах Waaagh, добавил редактируемое поле множителя дохода в плоскую таблицу и обновил визуальный Lua-пульт до 4 нативных скинов фракций (Империум, Орки, Некроны, Механикус) с десантом 74 отрядов.
+- **Бесплатная таблица Cheat Engine (`.CT v3.0`, патч `1.0.8+7153.120364` / BuildID `27447005`, проверено 43/43 в CE 7.6):** обновил AOB-сигнатуры ресурсов под патч `2026_12_delivery_patch2`, починил активацию скриптов в Cheat Engine `7.5/7.6+` и закрыл вылет в кампании Орков на ресурсах Waaagh, добавил редактируемое поле множителя дохода в плоскую таблицу и обновил визуальный Lua-пульт до 4 нативных скинов фракций (Империум, Орки, Некроны, Механикус) с десантом 74 отрядов.
 
 ## Скриншоты
 
